@@ -4,7 +4,7 @@
 
 ### [Tutorial](https://www.markdowntutorial.com/)
 
-* https://github.com/NiclasWinsAlways/Studieteknik/wiki/Italic-and-Bold
+* [Italic and Bold](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Italic-and-Bold)
 * https://github.com/NiclasWinsAlways/Studieteknik/wiki/Headers
 * https://github.com/NiclasWinsAlways/Studieteknik/wiki/Links
 * https://github.com/NiclasWinsAlways/Studieteknik/wiki/Images
