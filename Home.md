@@ -5,12 +5,12 @@
 ### [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italic and Bold](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Italic-and-Bold)
-* https://github.com/NiclasWinsAlways/Studieteknik/wiki/Headers
-* https://github.com/NiclasWinsAlways/Studieteknik/wiki/Links
-* https://github.com/NiclasWinsAlways/Studieteknik/wiki/Images
-* https://github.com/NiclasWinsAlways/Studieteknik/wiki/Blockquotes
-* https://github.com/NiclasWinsAlways/Studieteknik/wiki/Lists
-* https://github.com/NiclasWinsAlways/Studieteknik/wiki/Paragraph
+* [Headers](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Headers)
+* [Links](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Links)
+* [Images](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Images)
+* [Blockquotes](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Blockquotes)
+* [Lists](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Lists)
+* [Paragraphs](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Paragraph)
 
 
 
