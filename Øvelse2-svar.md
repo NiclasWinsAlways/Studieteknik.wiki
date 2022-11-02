@@ -1,6 +1,6 @@
 # User Story
 
-## Start Applikationen op
+## Start med at åbne den givende Applikationen op
 
 ## Du vil få 3 valgmuligheder vist overfor dig (1. Søg efter Fag 2. Søg efter lære 3. søg efter elev) tryk 1 for fag 
 
