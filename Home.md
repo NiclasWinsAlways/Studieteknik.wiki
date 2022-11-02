@@ -20,7 +20,7 @@
 
 ### User Story
 
-[Svar](https://github.com/NiclasWinsAlways/Studieteknik/wiki/%C3%98velse2-svar)
+ * [Svar](https://github.com/NiclasWinsAlways/Studieteknik/wiki/%C3%98velse2-svar)
 
 
 
