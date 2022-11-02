@@ -5,7 +5,7 @@
 
 #### 2.En stor gamingfirma skal udvikle et nyt spil til spillemarked som
 #### firmaet forventer at blive rigtigt populære
-##### Svar 2 Vandfaldsmodellen
+##### Svar 2 Agile
 
 #### 3.Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende.
 #### Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge
