@@ -1,6 +1,6 @@
 # 3 udviklings scenarioer:
 #### 1.Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
-##### Svar 1. Vandhaldsmodellen
+##### Svar 1. Agile
 
 
 #### 2.En stor gamingfirma skal udvikle et nyt spil til spillemarked som
