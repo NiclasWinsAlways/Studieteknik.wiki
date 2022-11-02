@@ -16,9 +16,11 @@
 
 
 ### Softwareudviklingsmodel
- * [Svar her](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Svar)
+ * [Svar](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Svar)
 
 ### User Story
+
+[Svar](https://github.com/NiclasWinsAlways/Studieteknik/wiki/%C3%98velse2-svar)
 
 
 
