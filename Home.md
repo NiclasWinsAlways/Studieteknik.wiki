@@ -16,12 +16,16 @@
 
 
 ### Softwareudviklingsmodel
+
  * [Svar](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Svar)
 
 ### User Story
 
  * [Svar](https://github.com/NiclasWinsAlways/Studieteknik/wiki/%C3%98velse2-svar)
 
+### Use Case Model og Beskrivelse
+
+* [UseCase] (https://github.com/NiclasWinsAlways/Studieteknik/wiki/Use-Case-og-Use-Case-Beskrivelse)
 
 
 
