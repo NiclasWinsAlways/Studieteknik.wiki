@@ -26,7 +26,7 @@
 ### Use Case Model og Beskrivelse
 * [UseCase](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Use-Case-og-Use-Case-Beskrivelse)
 
-# Wireframe Og Mockup
+### Wireframe Og Mockup
 * [Wireframe og Mockup](https://github.com/NiclasWinsAlways/Studieteknik/wiki/Wireframe-og-Mockup)
 
 
